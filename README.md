@@ -6,11 +6,12 @@ Im making this product so people can connect to their plants abit more, i think 
 
 The Electronics:
 
-<img width="311" height="191" alt="Screenshot 2026-11-18 164738" src="https://github.com/user-attachments/assets/b73540d9-3ce5-45fb-a677-076660dbf666" />
+<img width="494" height="356" alt="Screenshot 2026-12-07 094402" src="https://github.com/user-attachments/assets/0b5b6ab8-9ac4-4ea0-a499-0c2f861b1f73" />
 
-<img width="507" height="254" alt="Screenshot 2026-11-19 161701" src="https://github.com/user-attachments/assets/c0aac51c-7b8e-4e6f-9701-a4e93b6df0d9" />
+<img width="335" height="281" alt="Screenshot 2026-12-07 094340" src="https://github.com/user-attachments/assets/c38e8095-3ca6-4ab5-8284-3ddb29e1da28" />
 
-<img width="317" height="299" alt="Screenshot 2026-11-19 172310" src="https://github.com/user-attachments/assets/67973055-e956-4ced-b459-0f81efc04366" />
+<img width="610" height="285" alt="Screenshot 2026-12-07 092345" src="https://github.com/user-attachments/assets/1fda2e1c-fadb-4745-9cd8-a007cc3009db" />
+
 
 The CAD:
 
